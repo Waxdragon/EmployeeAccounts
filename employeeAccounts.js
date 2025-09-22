@@ -125,15 +125,15 @@ function getBonusPercent(salary) {
 }
 
 // Function to calculate salary details of an employee
-const employeeSalary = (emp) => {
-  const monthlySalary = emp.basic + emp.allowance;
+const employeeSalary = (employee) => {
+  const monthlySalary = employee.basic + employee.allowance;
   const bonusPercent = getBonusPercent(monthlySalary);
   const bonusSalary = Math.floor(monthlySalary * (bonusPercent / 100));
   const annualSalary = monthlySalary * 12;
   const annualBonusAmount = bonusSalary * 12;
 
   return {
-    name: emp.name,
+    name: employee.name,
     monthlySalary,
     annualSalary,
     bonusPercent: bonusPercent + "%",
